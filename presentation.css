@@ -1,0 +1,44 @@
+/* Kích thước chữ ưu tiên đọc rõ khi chiếu lên màn hình lớp học. */
+body{font-size:18px}
+.hero .eyebrow{font-size:.76rem;line-height:1.55}
+.collection{font-size:.78rem}
+h1{font-size:clamp(3.3rem,5.5vw,5.1rem)}
+.group-line{font-size:1.08rem;line-height:1.75}
+.text-link{font-size:.95rem}
+.hero-figure figcaption{font-size:.98rem}
+.section-heading .eyebrow,.immersive-heading .eyebrow{font-size:.8rem}
+.section-heading>p{font-size:1rem;line-height:1.8;max-width:450px}
+.viewer-top{font-size:.9rem}.icon-button{font-size:1.45rem}
+.image-caption{font-size:.96rem;line-height:1.65}.image-caption span:last-child{font-size:.78rem}
+.view-card{min-height:94px;grid-template-columns:34px 86px 1fr 20px;gap:13px;padding:12px}
+.view-card img{width:86px;height:68px}.view-card b{font-size:.98rem}.view-card small{font-size:.9rem;line-height:1.55}
+.tip-box p{font-size:.9rem;line-height:1.65}
+.immersive-heading h2{font-size:clamp(2.8rem,4.4vw,3.9rem)}
+.model-view-button,.model-reset{font-size:.85rem;padding:10px 14px}
+.model-viewport{height:min(72vh,720px);min-height:500px}
+.model-inscription span{font-size:.7rem}.model-inscription b{font-size:1.2rem}.model-inscription i{font-size:.72rem}
+.model-hint{font-size:.84rem;padding:10px 14px}.model-status{font-size:.75rem;padding-top:15px}
+.model-key b{font-size:.9rem}.model-key small{font-size:.78rem;line-height:1.5}
+.narrative .section-heading{margin-bottom:39px}
+.tab-button{padding-block:19px}.tab-button span{font-size:.95rem}.tab-button b{font-size:1rem}.tab-button i{font-size:1rem}
+.tab-panels{padding-top:36px}.panel-kicker{font-size:.8rem}.tab-panel h3{font-size:clamp(2.1rem,3vw,2.7rem);margin-bottom:24px}
+.tab-panel>p:not(.panel-kicker){font-size:1.08rem;line-height:1.95;margin-bottom:19px}
+.panel-note{font-size:1.08rem;line-height:1.55;padding:17px 19px}.panel-note span{font-size:2.3rem}
+.layer-list{gap:18px;margin-top:25px}.layer-list>div{padding:16px 16px 15px 49px;min-height:138px}.layer-list span{left:16px;top:16px;font-size:.9rem}
+.layer-list b{font-size:1rem}.layer-list p{font-size:.96rem;line-height:1.75}
+.footer-title{font-size:2rem}.footer-meta{font-size:.92rem}.back-top{font-size:.88rem}.footer-bottom{font-size:.7rem}
+@media(max-width:800px){
+  body{font-size:17px}.hero .eyebrow{font-size:.69rem}h1{font-size:clamp(3rem,11vw,4.2rem)}
+  .group-line{font-size:1rem}.section-heading>p{font-size:.98rem}.main-image-button{height:clamp(270px,76vw,430px)}
+  .image-caption{font-size:.92rem}.view-card{grid-template-columns:29px 78px 1fr 17px;min-height:88px}.view-card img{width:78px;height:62px}.view-card b{font-size:.92rem}.view-card small{font-size:.84rem}
+  .model-view-button,.model-reset{font-size:.76rem;padding:9px 10px}.model-viewport{height:64vh;min-height:430px;max-height:650px}
+  .tab-button{padding-block:15px}.tab-button b{font-size:.88rem}.tab-panels{padding-top:29px}.tab-panel>p:not(.panel-kicker){font-size:1rem;line-height:1.85}
+  .layer-list b{font-size:.95rem}.layer-list p{font-size:.88rem}.panel-note{font-size:.98rem}
+}
+@media(max-width:390px){
+  body{font-size:16px}.hero .eyebrow{font-size:.61rem}h1{font-size:2.8rem}.group-line{font-size:.95rem}
+  .view-card{grid-template-columns:24px 68px 1fr 13px;gap:8px;padding:9px}.view-card img{width:68px;height:54px}.view-card b{font-size:.86rem}.view-card small{font-size:.76rem}
+  .model-viewport{min-height:390px}.model-key b{font-size:.82rem}.model-key small{font-size:.72rem}
+  .tab-list{gap:0 7px}.tab-button{grid-template-columns:22px 1fr 11px;gap:5px}.tab-button b{font-size:.79rem}
+  .tab-panel>p:not(.panel-kicker){font-size:.96rem}.layer-list p{font-size:.84rem}.footer-title{font-size:1.55rem}
+}
